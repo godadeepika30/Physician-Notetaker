@@ -1,0 +1,6 @@
+spacy
+transformers
+scikit-learn
+torch
+sentence-transformers
+yake
